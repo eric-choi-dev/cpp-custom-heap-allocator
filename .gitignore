@@ -1,0 +1,14 @@
+build/
+bin/
+lib/
+*.exe
+*.out
+*.o
+*.obj
+.vscode/
+.idea/
+*.sln
+*.vcxproj
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
